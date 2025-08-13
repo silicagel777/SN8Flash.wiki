@@ -24,7 +24,7 @@ Notes:
 - Available as multiple open-source projects, for example:
   - http://dangerousprototypes.com/docs/FT2232_breakout_board
   - https://github.com/safarir/FT2232H-Type-C-Breakout
-- Very useful adapter that can also act as a JTAG programmer, but FT2232HL chips are expensive
+- Very useful adapter that can also act as a generic JTAG programmer, but FT2232HL chips are expensive
 
 
 ## Incompatible adapters
