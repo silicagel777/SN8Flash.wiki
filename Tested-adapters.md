@@ -6,7 +6,7 @@
 
 Notes:
 - You can buy it [on AliExpress](https://www.aliexpress.com/item/1005004399796277.html)
-- There are clones of this adapter that come without the jumper between VIO and 3 or 5V pins. There will be no signal on RX/TX lines without this jumper, so be sure to attach one!
+- There are clones of this adapter that come without the jumper between VIO and 3V3 or 5V pins. There will be no signal on RX/TX lines without this jumper, so be sure to attach one!
 
 ### CH340E-based adapter
 <p><img alt="CH343 USB-UART dongle" src="https://github.com/user-attachments/assets/06a06182-b656-4c2f-9f56-1df1a1535bf2" width=20% height=20%></p>
