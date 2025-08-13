@@ -1,4 +1,4 @@
-## Tested adapters
+## Compatible adapters
 
 ### CH343-based adapter from WeAct Studio
 
