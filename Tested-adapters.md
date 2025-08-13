@@ -14,6 +14,7 @@ Notes:
 Notes:
 - Available on AliExpress from many sellers, just search for "CH340E"
 - The DTR pin is mislabeled: it is actually RTS
+- Uses 5V signaling on RX/TX lines, might be bad for chips powered with 3.3V
 
 ### FT2232HL-based adapter
 
