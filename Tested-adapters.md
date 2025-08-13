@@ -8,7 +8,7 @@ Notes:
 - You can buy it [on AliExpress](https://www.aliexpress.com/item/1005004399796277.html)
 - There are clones of this adapter that come without the jumper between VIO and 3V3 or 5V pins. There will be no signal on RX/TX lines without this jumper, so be sure to attach one!
 
-### CH340E-based adapter
+### Generic CH340E-based adapter
 <p><img alt="CH343 USB-UART dongle" src="https://github.com/user-attachments/assets/06a06182-b656-4c2f-9f56-1df1a1535bf2" width=20% height=20%></p>
 
 Notes:
@@ -16,7 +16,7 @@ Notes:
 - The DTR pin is mislabeled: it is actually RTS
 - Uses 5V signaling on RX/TX lines, might be bad for chips powered with 3.3V
 
-### FT2232HL-based adapter
+### Generic FT2232HL-based adapter
 
 <p><img alt="FT2232HL USB-UART dongle" src="https://github.com/user-attachments/assets/2aa5c28c-aa45-4133-b6da-995a10312133" width=30% height=30%></p>
 
@@ -30,7 +30,7 @@ Notes:
 
 ## Incompatible adapters
 
-### CP2102 adapter
+### Generic CP2102 adapter
 <p><img alt="CH343 USB-UART dongle" src="https://github.com/user-attachments/assets/4d0d88a5-06bc-4c65-a260-cd9366b84e10" width=25% height=25%></p>
 
 Notes:
