@@ -38,3 +38,4 @@ Notes:
 - The chip has no markings and is most likely a counterfeit
 - The baud rate is off: looks like it doesn't support 750'000 baud properly
 - Doesn't work with the usual "resistor between TX and RX" circuit, might work with something more sophisticated (add a diode?..)
+- May work properly if you get a real CP2102 chip (or a better clone), but it is a lottery
