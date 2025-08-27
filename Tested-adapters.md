@@ -16,6 +16,14 @@ Notes:
 - The DTR pin is mislabeled: it is actually RTS
 - Uses 5V signaling on RX/TX lines, might be bad for chips powered with 3.3V
 
+### Generic FT232RL-based adapter
+
+<p><img alt="FT232RL USB-UART dongle" src="https://github.com/user-attachments/assets/cc8134ff-7634-45bf-9d93-7c078570b4a1" width=30% height=30%></p>
+
+Notes:
+- Available on AliExpress from many sellers, just search for "FT232RL"
+- Every FT232RL chip from China is counterfeit: you may encounter driver issues on Windows
+
 ### Generic FT2232HL-based adapter
 
 <p><img alt="FT2232HL USB-UART dongle" src="https://github.com/user-attachments/assets/2aa5c28c-aa45-4133-b6da-995a10312133" width=30% height=30%></p>
