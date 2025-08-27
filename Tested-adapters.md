@@ -18,7 +18,7 @@ Notes:
 
 ### Generic FT232RL-based adapter
 
-<p><img alt="FT232RL USB-UART dongle" src="https://github.com/user-attachments/assets/cc8134ff-7634-45bf-9d93-7c078570b4a1" width=30% height=30%></p>
+<p><img alt="FT232RL USB-UART dongle" src="https://github.com/user-attachments/assets/cc8134ff-7634-45bf-9d93-7c078570b4a1" width=35% height=35%></p>
 
 Notes:
 - Available on AliExpress from many sellers, just search for "FT232RL"
