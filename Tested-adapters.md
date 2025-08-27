@@ -26,7 +26,7 @@ Notes:
 
 ### Generic FT2232HL-based adapter
 
-<p><img alt="FT2232HL USB-UART dongle" src="https://github.com/user-attachments/assets/2aa5c28c-aa45-4133-b6da-995a10312133" width=30% height=30%></p>
+<p><img alt="FT2232HL USB-UART dongle" src="https://github.com/user-attachments/assets/2aa5c28c-aa45-4133-b6da-995a10312133" width=35% height=35%></p>
 
 Notes:
 - Available in multiple forms on AliExpress, just search for "FT2232HL"
