@@ -5,7 +5,7 @@
 <p><img alt="sonixflasher by ebastler" src="https://github.com/user-attachments/assets/66c7671b-866c-40d0-a6b7-ea360bd26396" width=45% height=45%></p>
 
 Notes:
-- A CH343-based adapter with SN8Flash connection circuit built-in!
+- A CH343-based adapter with the SN8Flash connection circuit built-in!
 - An [open-source project](https://github.com/ebastler/sonixflasher)
 - The dongle is not available on online marketplaces (yet?). You'll have to order it from a PCB manufacturer like JLCPCB.
 
