@@ -1,4 +1,4 @@
-## Dedicated hardware
+## Dedicated adapters
 
 ### sonixflasher by ebastler
 
