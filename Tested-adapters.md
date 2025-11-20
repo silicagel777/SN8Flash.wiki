@@ -2,7 +2,7 @@
 
 ### sonixflasher by ebastler
 
-<p><img alt="sonixflasher by ebastler" src="https://github.com/user-attachments/assets/66c7671b-866c-40d0-a6b7-ea360bd26396" width=40% height=40%></p>
+<p><img alt="sonixflasher by ebastler" src="https://github.com/user-attachments/assets/66c7671b-866c-40d0-a6b7-ea360bd26396" width=45% height=45%></p>
 
 Notes:
 - A CH343-based adapter with SN8Flash connection circuit built-in!
